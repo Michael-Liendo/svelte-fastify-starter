@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+@import 'tailwindcss';
+
+@theme {
+	/* Navy → Midnight - Dark color */
+	--color-navy-50: #E8E8EC;
+	--color-navy-100: #D1D1D9;
+	--color-navy-200: #A3A3B3;
+	--color-navy-300: #75758D;
+	--color-navy-400: #474767;
+	--color-navy-500: #2D2D45;
+	--color-navy-600: #23233A;
+	--color-navy-700: #1A1A2E;
+	--color-navy-800: #111120;
+	--color-navy-900: #080812;
+
+	/* Teal - Primary brand color (#0A6B5C) */
+	--color-teal-50: #E8F5F2;
+	--color-teal-100: #D1EBE5;
+	--color-teal-200: #A3D7CB;
+	--color-teal-300: #75C3B1;
+	--color-teal-400: #47AF97;
+	--color-teal-500: #0D8B78;
+	--color-teal-600: #0A6B5C;
+	--color-teal-700: #085A4D;
+	--color-teal-800: #06493E;
+	--color-teal-900: #04382F;
+
+	/* Accent - Amber warm (#F5A623) */
+	--color-accent-50: #FFF8EC;
+	--color-accent-100: #FEF0D4;
+	--color-accent-200: #FDE1A9;
+	--color-accent-300: #FBCF7E;
+	--color-accent-400: #F9BD53;
+	--color-accent-500: #F5A623;
+	--color-accent-600: #D4901E;
+	--color-accent-700: #B37A19;
+	--color-accent-800: #926414;
+	--color-accent-900: #714E0F;
+
+	/* Functional Colors */
+	--color-score-hot: #22C55E;
+	--color-score-warm: #F5A623;
+	--color-score-cold: #9CA3AF;
+	--color-error: #EF4444;
+	--color-success: #22C55E;
+	--color-info: #3B82F6;
+
+	/* Soft Gray */
+	--color-soft-gray: #F7F7F5;
+
+	/* Font */
+	--font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+	/* Shadows */
+	--shadow-sm: 0 1px 2px rgba(15, 27, 45, 0.05);
+	--shadow-md: 0 4px 12px rgba(15, 27, 45, 0.08);
+	--shadow-lg: 0 8px 24px rgba(15, 27, 45, 0.12);
+}
+
+:root {
+	--radius-sm: 6px;
+	--radius-md: 8px;
+	--radius-lg: 12px;
+	--radius-xl: 16px;
+	--transition: 150ms ease;
+}
+
+html {
+	font-family: var(--font-sans);
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+body {
+	color: var(--color-navy-700);
+	background-color: #ffffff;
+}

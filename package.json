@@ -1,0 +1,29 @@
+{
+	"name": "svelte-fastify-starter",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"workspaces": [
+		"shared",
+		"client",
+		"server"
+	],
+	"scripts": {
+		"dev": "npm run dev --workspace=client",
+		"dev:server": "npm run dev --workspace=server",
+		"build": "npm run build --workspace=shared && npm run build --workspace=server && npm run build --workspace=client",
+		"check": "npm run check --workspace=client",
+		"lint": "biome check .",
+		"lint:fix": "biome check --fix .",
+		"format": "biome format --write . && npm run format:svelte --workspace=client",
+		"format:check": "biome format . && npm run format:svelte:check --workspace=client",
+		"validate": "npm run lint && npm run build && npm run check --workspace=client",
+		"precommit": "npm run lint:fix && npm run format && npm run validate"
+	},
+	"engines": {
+		"node": ">=20.0.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.10"
+	}
+}
